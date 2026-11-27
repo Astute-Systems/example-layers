@@ -15,8 +15,8 @@ gva-layers/
 ├── config.json                          # top-level manifest — points to each product's config file
 ├── talos/
 │   ├── talos_config.json                # main settings — map centre, connectors, pointer to data layers
-│   ├── bms-data-layers.json             # data layer definitions — airports, airspaces, maritime zones, etc.
-│   ├── bms-map-sources.json             # map tile/source definitions
+│   ├── talos-data-layers.json             # data layer definitions — airports, airspaces, maritime zones, etc.
+│   ├── talos-map-sources.json             # map tile/source definitions
 │   ├── data/                            # local geospatial data referenced by bms-data-layers.json
 │   └── connectors/
 │       ├── adbs/adsb_config.json        # ADS-B connector config
