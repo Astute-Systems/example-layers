@@ -1,0 +1,5 @@
+{
+    "description": "HERMES configuration for Paris Nord Villepinte (no HERMES setting is read from here yet)",
+    "location": "paris",
+    "locale": "fr_FR"
+}

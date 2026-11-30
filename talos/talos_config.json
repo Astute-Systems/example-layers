@@ -1,5 +1,5 @@
 {
-    "description": "BMS settings for Eurosatory 2026 \u2014 Paris Nord Villepinte Exhibition Centre.",
+    "description": "BMS settings for Eurosatory 2026 — Paris Nord Villepinte Exhibition Centre.",
     "location": "paris",
     "system": {
         "defaultLatitude": 48.9714,
@@ -11,7 +11,7 @@
         "callsign": "EUROSATORY"
     },
     "dataLayers": {
-        "layersFile": "bms-data-layers.json"
+        "layersFile": "talos-data-layers.json"
     },
     "routes": {
         "defaultRoute": ""
@@ -27,9 +27,11 @@
             "pollInterval": 0
         },
         "gtfs": {
+            "sourcesFile": "connectors/gtfs/gtfs_sources.json",
             "enabled": false
         },
         "ais": {
+            "configFile": "connectors/ais/ais_config.json",
             "enabled": false
         },
         "adsb": {
@@ -38,6 +40,12 @@
         },
         "cot": {
             "configFile": "connectors/cot/cot_config.json"
+        },
+        "spx": {
+            "configFile": "connectors/spx/spx_config.json"
+        },
+        "sapient": {
+            "configFile": "connectors/sapient/sapient_config.json"
         }
     },
     "display": {

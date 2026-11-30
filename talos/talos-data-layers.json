@@ -1,0 +1,34 @@
+{
+    "dataLayers": [
+        {
+            "layerName": "Airports (Global)",
+            "layerType": "airports",
+            "file": "aviation/airports.csv",
+            "format": "csv",
+            "enabled": true,
+            "visible": true,
+            "zIndex": 100,
+            "description": "Airport locations from the OurAirports global dataset"
+        },
+        {
+            "layerName": "Airport Frequencies",
+            "layerType": "frequencies",
+            "file": "aviation/airport-frequencies.csv",
+            "format": "csv",
+            "enabled": true,
+            "visible": true,
+            "zIndex": 101,
+            "description": "Airport radio frequencies (loaded with airports)"
+        },
+        {
+            "layerName": "Navigation Aids (Global)",
+            "layerType": "navaids",
+            "file": "aviation/navaids.csv",
+            "format": "csv",
+            "enabled": true,
+            "visible": true,
+            "zIndex": 102,
+            "description": "Aviation navigational aids (VOR, NDB, DME) from the OurAirports global dataset"
+        }
+    ]
+}

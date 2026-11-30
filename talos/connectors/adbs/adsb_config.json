@@ -1,0 +1,9 @@
+{
+    "clientId": "${OPENSKY_CLIENT_ID}",
+    "clientSecret": "${OPENSKY_CLIENT_SECRET}",
+    "centerLat": 48.9714,
+    "centerLon": 2.5254,
+    "radiusKm": 370.0,
+    "intervalSeconds": 10,
+    "description": "OpenSky Network API configuration — 370 km radius around Paris Nord Villepinte"
+}
