@@ -1,0 +1,9 @@
+{
+    "clientId": "${OPENSKY_CLIENT_ID}",
+    "clientSecret": "${OPENSKY_CLIENT_SECRET}",
+    "centerLat": 24.417,
+    "centerLon": 54.437,
+    "radiusKm": 370.0,
+    "intervalSeconds": 10,
+    "description": "OpenSky Network API configuration — 370 km radius around Abu Dhabi / أبوظبي — ADNEC (IDEX)"
+}
