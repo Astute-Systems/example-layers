@@ -5,5 +5,5 @@
     "centerLon": 153.0251,
     "radiusNm": 200.0,
     "navalOnly": false,
-    "description": "AISStream.io API configuration. useCurrentLocation=true prefers the device's live GPS fix over centerLat/centerLon for a portable, region-independent default; centerLat/centerLon (English Channel, North Sea and Bay of Biscay approaches) are used as the fallback when no GPS fix is available."
+    "description": "AISStream.io API configuration for the Brisbane / Fortitude Valley demo. useCurrentLocation=true prefers the device's GPS fix; centerLat/centerLon (the nearest sea approaches) are used when there is none."
 }

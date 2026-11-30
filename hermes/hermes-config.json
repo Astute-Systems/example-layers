@@ -1,0 +1,5 @@
+{
+    "description": "HERMES configuration for Brisbane / Fortitude Valley (no HERMES setting is read from here yet)",
+    "location": "brisbane",
+    "locale": "en_AU"
+}

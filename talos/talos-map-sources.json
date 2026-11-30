@@ -260,6 +260,25 @@
             ]
         },
         {
+            "provider": "AWSTerrainTiles",
+            "sources": [
+                {
+                    "name": "AWS - Terrarium Elevation (DEM)",
+                    "minZoom": 0,
+                    "maxZoom": 15,
+                    "tileType": "png",
+                    "tileUpdate": "None",
+                    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{$z}/{$x}/{$y}.png",
+                    "backgroundColor": "#000000",
+                    "isOverlay": true,
+                    "isElevationSource": true,
+                    "overlayOpacity": 0.6,
+                    "provider": "AWSTerrainTiles",
+                    "sourceFile": "aws_terrarium_elevation.xml"
+                }
+            ]
+        },
+        {
             "provider": "NAIP",
             "sources": [
                 {
@@ -409,7 +428,20 @@
             "provider": "openseamap",
             "sources": [
                 {
-                    "name": "OpenSeaMap - Seamarks",
+                    "name": "OpenSeaMap \u2013 Base Chart",
+                    "minZoom": 0,
+                    "maxZoom": 18,
+                    "tileType": "png",
+                    "url": "https://t2.openseamap.org/tiles/base/{$z}/{$x}/{$y}.png",
+                    "coordinateSystem": "EPSG:3857",
+                    "backgroundColor": "#000000",
+                    "ignoreErrors": false,
+                    "serverParts": "t1,t2,t3",
+                    "provider": "openseamap",
+                    "sourceFile": "openseamap_base_chart.xml"
+                },
+                {
+                    "name": "OpenSeaMap \u2013 Seamarks",
                     "minZoom": 0,
                     "maxZoom": 18,
                     "tileType": "png",
@@ -533,6 +565,7 @@
                     "url": "https://tile.openstreetmap.org/{$z}/{$x}/{$y}.png",
                     "backgroundColor": "#000000",
                     "provider": "OpenStreetMap",
+                    "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
                     "sourceFile": "bms_osm.json"
                 },
                 {
@@ -544,6 +577,7 @@
                     "url": "http://127.0.0.1:8081/tile/{$z}/{$x}/{$y}.png",
                     "backgroundColor": "#F2EFE9",
                     "provider": "OpenStreetMap",
+                    "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
                     "sourceFile": "bms_osm_local_render.json"
                 }
             ]
@@ -666,12 +700,23 @@
                     "name": "GA - Topographic",
                     "minZoom": 0,
                     "maxZoom": 16,
-                    "tileType": "png",
+                    "tileType": "jpg",
                     "tileUpdate": "None",
                     "url": "https://services.ga.gov.au/gis/rest/services/Topographic_Base_Map/MapServer/tile/{$z}/{$y}/{$x}",
                     "backgroundColor": "#F5F3EE",
                     "provider": "GeoscienceAustralia",
                     "sourceFile": "ga_topographic.xml"
+                },
+                {
+                    "name": "GA - Satellite Imagery",
+                    "minZoom": 0,
+                    "maxZoom": 16,
+                    "tileType": "jpg",
+                    "tileUpdate": "None",
+                    "url": "https://services.ga.gov.au/gis/rest/services/NM_Satellite_Imagery/MapServer/tile/{$z}/{$y}/{$x}",
+                    "backgroundColor": "#000000",
+                    "provider": "GeoscienceAustralia",
+                    "sourceFile": "ga_satellite_imagery.xml"
                 }
             ]
         },
@@ -687,6 +732,7 @@
                     "url": "http://localhost:8070/tiles/openstreetmap-openstreetmap---standard/{$z}/{$x}/{$y}.png",
                     "backgroundColor": "#E8E0D8",
                     "provider": "LocalTileServer",
+                    "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
                     "sourceFile": "local_osm.xml"
                 },
                 {
@@ -787,6 +833,17 @@
                     "backgroundColor": "#000000",
                     "provider": "LocalTileServer",
                     "sourceFile": "local_sentinel2_swir.xml"
+                },
+                {
+                    "name": "Local - OpenSeaMap Base",
+                    "minZoom": 0,
+                    "maxZoom": 18,
+                    "tileType": "png",
+                    "tileUpdate": "None",
+                    "url": "http://localhost:8070/tiles/openseamap-openseamap-\u2013-base-chart/{$z}/{$x}/{$y}.png",
+                    "backgroundColor": "#FFFFFF",
+                    "provider": "LocalTileServer",
+                    "sourceFile": "local_openseamap_base.xml"
                 },
                 {
                     "name": "Local - Bing Satellite",

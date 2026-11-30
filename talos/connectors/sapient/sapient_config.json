@@ -1,9 +1,9 @@
 {
     "description": "SAPIENT connector configuration for BMS application",
-    "note": "Configure connection to SAPIENT Data Fusion Node or run as server for sensor connections",
+    "note": "SAPIENT connector in BMS receives fused tracks via UDP multicast only",
     "connectors": [
         {
-            "id": "sapient-dfn",
+            "id": "sapient-multicast",
             "type": "sapient",
             "enabled": false,
             "config": {
@@ -13,7 +13,6 @@
                 "nodeId": "",
                 "defaultAffiliation": "unknown",
                 "staleTimeout": 300,
-                "reconnectInterval": 5,
                 "forceUnsetSidcIdentity": true,
                 "unsetSidcIdentity": "unknown",
                 "classificationSidcMap": {
@@ -33,19 +32,6 @@
                     "passive rf": "SFGPUSMV-------",
                     "p_rf": "SFGPUSMV-------"
                 }
-            }
-        },
-        {
-            "id": "sapient-server",
-            "type": "sapient",
-            "enabled": false,
-            "config": {
-                "mode": "server",
-                "host": "0.0.0.0",
-                "port": 8080,
-                "nodeId": "",
-                "defaultAffiliation": "unknown",
-                "staleTimeout": 300
             }
         }
     ],

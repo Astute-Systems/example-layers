@@ -1,5 +1,5 @@
 {
-    "description": "BMS settings for Brisbane demo \u2014 centred on Fortitude Valley, QLD, Australia.",
+    "description": "BMS settings for Brisbane demo — centred on Fortitude Valley, QLD, Australia.",
     "location": "brisbane",
     "system": {
         "defaultLatitude": -27.4568,
@@ -11,7 +11,7 @@
         "callsign": "WOMBAT"
     },
     "dataLayers": {
-        "layersFile": "bms-data-layers.json"
+        "layersFile": "talos-data-layers.json"
     },
     "routes": {
         "defaultRoute": ""

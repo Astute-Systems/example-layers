@@ -2,11 +2,11 @@
     "description": "GVA HMI Configuration",
     "version": "1.0",
     "system": {
-        "defaultLatitude": -27.470,
-        "defaultLongitude": 153.021,
+        "defaultLatitude": -27.4568,
+        "defaultLongitude": 153.0357,
         "locale": "en_AU",
         "units": "metric",
-        "theme": "defstan",
+        "theme": "material-gva",
         "ddsDomain": 0,
         "maintPin": "1234"
     },
@@ -514,10 +514,13 @@
     },
     "cameras": [
         {
-            "dayStream": "RWS",
+            "dayStream": "RWS-Day",
+            "nightStream": "RWS-Night",
             "bearing": 30,
             "fov": 40,
-            "ppiVisible": false,
+            "ppiVisible": true,
+            "ppiMountRole": "RESOURCEROLE::RwsCameraMount",
+            "ppiSensorRole": "RESOURCEROLE::RwsCameraSensor",
             "labels": {
                 "en": "Weapon",
                 "fr": "Arme",

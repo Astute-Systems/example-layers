@@ -1,6 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$comment": "Example SPX RADAR connector configuration for Cambridge Pixel integration",
+    "$comment": "Example SPX RADAR connector configuration for Cambridge Pixel integration. Optional settings: sensorLatitude + sensorLongitude (radar position, used when the tracker status message gives none; without either, minimal/normal track reports cannot be placed). Tracks are plotted Unknown until the operator classifies them.",
     "connectorId": "spx",
     "enabled": true,
     "autoStart": false,
@@ -9,6 +9,7 @@
         "port": 5079,
         "interface": "",
         "staleTimeoutSec": 30,
-        "calculateLatLon": true
+        "calculateLatLon": true,
+        "dimension": "air"
     }
 }
