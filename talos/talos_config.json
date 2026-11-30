@@ -1,5 +1,5 @@
 {
-    "description": "BMS settings for Perth demo \u2014 centred on Perth CBD, WA, Australia.",
+    "description": "BMS settings for Perth demo — centred on Perth CBD, WA, Australia.",
     "location": "perth",
     "system": {
         "defaultLatitude": -31.9505,
@@ -10,7 +10,7 @@
         "zoneName": "Perth / CBD"
     },
     "dataLayers": {
-        "layersFile": "bms-data-layers.json"
+        "layersFile": "talos-data-layers.json"
     },
     "routes": {
         "defaultRoute": ""
@@ -24,15 +24,15 @@
             "pollInterval": 0
         },
         "gtfs": {
-            "sourcesFile": "connectors/gtfs/gtfs_sources_aus.json",
+            "sourcesFile": "connectors/gtfs/gtfs_sources.json",
             "enabled": false
         },
         "ais": {
-            "configFile": "connectors/ais/ais_config_aus.json",
+            "configFile": "connectors/ais/ais_config.json",
             "enabled": false
         },
         "adsb": {
-            "configFile": "connectors/adbs/adsb_config_aus.json",
+            "configFile": "connectors/adbs/adsb_config.json",
             "enabled": false
         },
         "cot": {

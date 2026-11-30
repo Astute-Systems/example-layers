@@ -1,0 +1,5 @@
+{
+    "description": "HERMES configuration for Perth / CBD (no HERMES setting is read from here yet)",
+    "location": "perth",
+    "locale": "en_AU"
+}

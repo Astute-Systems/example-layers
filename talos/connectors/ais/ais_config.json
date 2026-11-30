@@ -1,0 +1,9 @@
+{
+    "apiKey": "${AISSTREAM_TOKEN}",
+    "useCurrentLocation": true,
+    "centerLat": -32.05,
+    "centerLon": 115.74,
+    "radiusNm": 200.0,
+    "navalOnly": false,
+    "description": "AISStream.io API configuration for the Perth / CBD demo. useCurrentLocation=true prefers the device's GPS fix; centerLat/centerLon (the nearest sea approaches) are used when there is none."
+}
