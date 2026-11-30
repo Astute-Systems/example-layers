@@ -1,16 +1,16 @@
 {
-    "description": "BMS settings for Brisbane demo \u2014 centred on Fortitude Valley, QLD, Australia.",
-    "location": "brisbane",
+    "description": "TALOS settings for the K-DEX demo — centred on Seoul (서울특별시), Republic of Korea.",
+    "location": "seoul",
     "system": {
-        "defaultLatitude": -27.4568,
-        "defaultLongitude": 153.0357,
-        "fallbackLatitude": -27.4568,
-        "fallbackLongitude": 153.0357,
+        "defaultLatitude": 37.5665,
+        "defaultLongitude": 126.978,
+        "fallbackLatitude": 37.5665,
+        "fallbackLongitude": 126.978,
         "defaultZoom": 10,
-        "zoneName": "Brisbane / Fortitude Valley"
+        "zoneName": "Seoul / 서울 (K-DEX)"
     },
     "dataLayers": {
-        "layersFile": "bms-data-layers.json"
+        "layersFile": "talos-data-layers.json"
     },
     "routes": {
         "defaultRoute": ""
@@ -18,23 +18,22 @@
     "connectors": {
         "json-file": {
             "filePaths": [
-                "connectors/json/demo_objects.json",
-                "connectors/json/test_objects.json"
+                "connectors/json/demo_objects.json"
             ],
             "watchFile": false,
             "pollInterval": 0
         },
         "gtfs": {
-            "sourcesFile": "connectors/gtfs/gtfs_sources_aus.json",
+            "sourcesFile": "connectors/gtfs/gtfs_sources.json",
             "enabled": false
         },
         "ais": {
-            "configFile": "connectors/ais/ais_config_aus.json",
-            "enabled": false
+            "configFile": "connectors/ais/ais_config.json",
+            "enabled": true
         },
         "adsb": {
-            "configFile": "connectors/adbs/adsb_config_aus.json",
-            "enabled": false
+            "configFile": "connectors/adbs/adsb_config.json",
+            "enabled": true
         },
         "cot": {
             "configFile": "connectors/cot/cot_config.json"

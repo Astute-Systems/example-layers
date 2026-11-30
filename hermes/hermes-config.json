@@ -1,0 +1,5 @@
+{
+    "description": "HERMES configuration for Seoul / 서울 (K-DEX) (no HERMES setting is read from here yet)",
+    "location": "seoul",
+    "locale": "ko_KR"
+}

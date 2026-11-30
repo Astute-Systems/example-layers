@@ -1,0 +1,9 @@
+{
+    "apiKey": "${AISSTREAM_TOKEN}",
+    "useCurrentLocation": true,
+    "centerLat": 37.3,
+    "centerLon": 126.4,
+    "radiusNm": 200.0,
+    "navalOnly": false,
+    "description": "AISStream.io API configuration for the Seoul / 서울 (K-DEX) demo. useCurrentLocation=true prefers the device's GPS fix; centerLat/centerLon (the nearest sea approaches) are used when there is none."
+}

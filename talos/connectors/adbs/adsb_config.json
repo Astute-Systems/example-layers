@@ -1,0 +1,9 @@
+{
+    "clientId": "${OPENSKY_CLIENT_ID}",
+    "clientSecret": "${OPENSKY_CLIENT_SECRET}",
+    "centerLat": 37.5665,
+    "centerLon": 126.978,
+    "radiusKm": 370.0,
+    "intervalSeconds": 10,
+    "description": "OpenSky Network API configuration — 370 km radius around Seoul / 서울 (K-DEX)"
+}
