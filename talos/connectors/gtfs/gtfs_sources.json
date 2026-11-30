@@ -41,8 +41,8 @@
             "intervalSeconds": 60,
             "enabled": true,
             "provider": "National Transport Authority (Ireland)",
-            "coverage": "Republic of Ireland buses, DART trains, and cross-border Translink/Bus \u00c9ireann services into NI",
-            "note": "Free API key: https://developer.nationaltransport.ie/signup \u2014 includes all vehicle types"
+            "coverage": "Republic of Ireland buses, DART trains, and cross-border Translink/Bus Éireann services into NI",
+            "note": "Free API key: https://developer.nationaltransport.ie/signup — includes all vehicle types"
         },
         {
             "id": "tfi-trip-updates",

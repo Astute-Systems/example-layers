@@ -1,5 +1,5 @@
 {
-    "description": "BMS settings for Belfast \u2014 Belfast Harbour/Titanic Quarter, Northern Ireland.",
+    "description": "BMS settings for Belfast — Belfast Harbour/Titanic Quarter, Northern Ireland.",
     "location": "belfast",
     "system": {
         "defaultLatitude": 54.5973,
@@ -11,7 +11,7 @@
         "callsign": "BELFAST"
     },
     "dataLayers": {
-        "layersFile": "bms-data-layers.json"
+        "layersFile": "talos-data-layers.json"
     },
     "routes": {
         "defaultRoute": ""
@@ -25,19 +25,25 @@
             "pollInterval": 0
         },
         "gtfs": {
-            "enabled": true,
-            "sourcesFile": "connectors/gtfs/gtfs_sources.json"
+            "sourcesFile": "connectors/gtfs/gtfs_sources.json",
+            "enabled": true
         },
         "ais": {
-            "enabled": true,
-            "configFile": "connectors/ais/ais_config.json"
+            "configFile": "connectors/ais/ais_config.json",
+            "enabled": true
         },
         "adsb": {
-            "enabled": true,
-            "configFile": "connectors/adbs/adsb_config.json"
+            "configFile": "connectors/adbs/adsb_config.json",
+            "enabled": true
         },
         "cot": {
             "configFile": "connectors/cot/cot_config.json"
+        },
+        "spx": {
+            "configFile": "connectors/spx/spx_config.json"
+        },
+        "sapient": {
+            "configFile": "connectors/sapient/sapient_config.json"
         }
     },
     "display": {

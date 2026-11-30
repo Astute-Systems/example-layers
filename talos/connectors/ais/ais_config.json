@@ -1,5 +1,5 @@
 {
-    "apiKey": "${AISTREAM_TOKEN}",
+    "apiKey": "${AISSTREAM_TOKEN}",
     "centerLat": 54.5973,
     "centerLon": -5.9301,
     "radiusNm": 200.0,
@@ -11,5 +11,6 @@
     "showFishing": true,
     "showSearchRescue": true,
     "showLawEnforcement": true,
-    "description": "AISStream.io API configuration for Belfast/Irish Sea vessel tracking \u2014 200 nm radius covering Irish Sea, North Channel, and approaches. Get a free API key from https://aisstream.io/authenticate"
+    "useCurrentLocation": true,
+    "description": "AISStream.io API configuration for the Belfast Harbour demo. useCurrentLocation=true prefers the device's GPS fix; centerLat/centerLon (the nearest sea approaches) are used when there is none."
 }
