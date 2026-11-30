@@ -6,7 +6,7 @@
         "defaultLongitude": -0.5389,
         "locale": "en_GB",
         "units": "metric",
-        "theme": "defstan",
+        "theme": "material-gva",
         "ddsDomain": 0,
         "maintPin": "1234"
     },
@@ -514,10 +514,13 @@
     },
     "cameras": [
         {
-            "dayStream": "RWS",
+            "dayStream": "RWS-Day",
+            "nightStream": "RWS-Night",
             "bearing": 30,
             "fov": 40,
-            "ppiVisible": false,
+            "ppiVisible": true,
+            "ppiMountRole": "RESOURCEROLE::RwsCameraMount",
+            "ppiSensorRole": "RESOURCEROLE::RwsCameraSensor",
             "labels": {
                 "en": "Weapon",
                 "fr": "Arme",

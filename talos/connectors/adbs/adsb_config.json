@@ -5,5 +5,5 @@
     "centerLon": -0.5389,
     "radiusKm": 200.0,
     "intervalSeconds": 10,
-    "description": "OpenSky Network API configuration — 200nm radius covers Millbrook Proving Ground (UTAC), Bedford, and southern England, France and Benelux"
+    "description": "OpenSky Network API configuration — 200 km radius around Millbrook / Bedford"
 }
