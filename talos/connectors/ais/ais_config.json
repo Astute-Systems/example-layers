@@ -1,0 +1,9 @@
+{
+    "apiKey": "${AISSTREAM_TOKEN}",
+    "useCurrentLocation": true,
+    "centerLat": 50.8,
+    "centerLon": -1.1,
+    "radiusNm": 200.0,
+    "navalOnly": false,
+    "description": "AISStream.io API configuration for the London / Farnborough demo. useCurrentLocation=true prefers the device's GPS fix; centerLat/centerLon (the nearest sea approaches) are used when there is none."
+}

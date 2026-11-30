@@ -1,0 +1,9 @@
+{
+    "clientId": "${OPENSKY_CLIENT_ID}",
+    "clientSecret": "${OPENSKY_CLIENT_SECRET}",
+    "centerLat": 51.2777,
+    "centerLon": -0.7761,
+    "radiusKm": 370.0,
+    "intervalSeconds": 10,
+    "description": "OpenSky Network API configuration — 370 km radius around London / Farnborough"
+}

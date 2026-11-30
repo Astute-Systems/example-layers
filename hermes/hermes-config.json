@@ -1,0 +1,5 @@
+{
+    "description": "HERMES configuration for London / Farnborough (no HERMES setting is read from here yet)",
+    "location": "london",
+    "locale": "en_GB"
+}

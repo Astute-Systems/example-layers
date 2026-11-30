@@ -1,5 +1,5 @@
 {
-    "description": "GVA Layers — top-level manifest pointing to each product's configuration",
+    "description": "Example layers — top-level manifest pointing to each product's configuration",
     "products": {
         "talos": {
             "configFile": "talos/talos_config.json"
