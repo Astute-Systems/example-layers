@@ -1,0 +1,9 @@
+{
+    "apiKey": "${AISSTREAM_TOKEN}",
+    "useCurrentLocation": true,
+    "centerLat": -27.4698,
+    "centerLon": 153.0251,
+    "radiusNm": 200.0,
+    "navalOnly": false,
+    "description": "AISStream.io API configuration for the Brisbane / Fortitude Valley demo. useCurrentLocation=true prefers the device's GPS fix; centerLat/centerLon (the nearest sea approaches) are used when there is none."
+}

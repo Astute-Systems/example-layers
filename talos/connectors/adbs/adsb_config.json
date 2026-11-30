@@ -1,0 +1,9 @@
+{
+    "clientId": "${OPENSKY_CLIENT_ID}",
+    "clientSecret": "${OPENSKY_CLIENT_SECRET}",
+    "centerLat": -27.4568,
+    "centerLon": 153.0357,
+    "radiusKm": 200.0,
+    "intervalSeconds": 10,
+    "description": "OpenSky Network API configuration — 200 km radius around Brisbane / Fortitude Valley"
+}
